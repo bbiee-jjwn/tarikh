@@ -1,0 +1,122 @@
+<html>
+    <head>
+        <title>Tarikh Sabiqin</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="navbar">
+            <div class="title">Tarikh Sabiqin</div>
+            <a href="sirah/chapter.html">Sirah Nabawiyah</a>
+            <a href="khulafa.html">Khulafa' Rasyidin</a>
+            <a href="sahabat/chapter.html">Kisah Para Sahabat</a>
+            <a href="ulama/chapter.html">Biografi Ulama'</a>
+        </div>
+
+        <div class="banner">
+            <img src="img/mosque.png" alt="Masjid">
+            <div class="button-container">
+                <a href="chapter.html" class="button">Jelajahi Sekarang</a>
+            </div>
+        </div>
+        <P>
+           <h2>- History in Frames -</h2>
+        </P>
+       
+        <!-- Coverflow Swiper -->
+<div class="swiper mySwiper">
+  <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="img/1.png" alt="Poster 1"></div>
+      <div class="swiper-slide"><img src="img/2.png" alt="Poster 2"></div>
+      <div class="swiper-slide"><img src="img/3.png" alt="Poster 3"></div>
+      <div class="swiper-slide"><img src="img/4.png" alt="Poster 4"></div>
+      <div class="swiper-slide"><img src="img/5.png" alt="Poster 5"></div>
+      <div class="swiper-slide"><img src="img/6.png" alt="Poster 5"></div>
+      <div class="swiper-slide"><img src="img/8.png" alt="Poster 5"></div>
+      <div class="swiper-slide"><img src="img/9.png" alt="Poster 5"></div>
+  </div>
+  <!-- Pagination (bulatan di bawah) -->
+  <div class="swiper-pagination"></div>
+</div>
+
+<div class="lihat-selengkapnya-container">
+    <a href="poster2.html" class="lihat-selengkapnya">Download Disini</a>
+</div>
+
+<div class="video-section">
+    <h2>History in Motion</h2>
+    <div class="video-container">
+        <div class="video-main">
+            <video src="img/animasi 2.mp4" controls></video>
+            <h3>Sirah Nabawiyah | Part 1</h3>
+            <p>Lihat Sejarah kelahiran Nabi Muhammad dan masa kecilnya di sini</p>
+        </div>
+        <div class="video-list">
+            <div class="video-item">
+                <video src="img/animasi 2.mp4" controls></video>
+                    <h3>Sirah Nabawiyah | Part 2</h3>
+                    <p>Lihat Sejarah kelahiran Nabi Muhammad dan masa kecilnya di sini</p>
+                </a>
+            </div>
+            <div class="video-item">
+                <video src="img/animasi 2.mp4" controls></video>
+                    <h3>Sirah Nabawiyah | Part 3</h3>
+                    <p>Lihat Sejarah kelahiran Nabi Muhammad dan masa kecilnya di sini</p>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="reading-section">
+    <div class="section-header">
+        <h3>History in Words</h3>
+        <p>Mulai pelajari Sejarah Islam dengan riwayat yang shahih di sini</p>
+    </div>
+    <div class="reading-cards">
+        <div class="card">
+            <img src="img/gambar 1.png" alt="Sirah Nabawiyah">
+            <h4>Sirah Nabawiyah</h4>
+            <a href="chapter.html" class="btn">Jelajahi Disini</a>
+        </div>
+        <div class="card">
+            <img src="img/gambar 2.png" alt="Khulafa' Ar-Rasyidin">
+            <h4>Khulafa’ Ar - Rasyidin</h4>
+            <a href="khulafa.html" class="btn">Jelajahi Disini</a>
+        </div>
+        <div class="card">
+            <img src="img/gambar 3.jpg" alt="Kisah Para Sahabat">
+            <h4>Kisah Para Sahabat</h4>
+            <a href="chapter.html" class="btn">Jelajahi Disini</a>
+        </div>
+    </div>
+</div>
+
+
+        <!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+   var swiper = new Swiper(".mySwiper", {
+    effect: "coverflow",
+    grabCursor: true,
+    centeredSlides: true,
+    slidesPerView: "auto",
+    coverflowEffect: {
+        rotate: 0,
+        stretch: 10, // Sesuaikan untuk memastikan rata tengah
+        depth: 200,
+        modifier: 1,
+        slideShadows: false,
+    },
+    loop: true,
+    allowTouchMove: true, // Bisa geser pakai tap atau swipe
+    slideToClickedSlide: true, // Geser ketika di tap
+    pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+    },
+});
+
+</script>
+
+    </body>
+</html>
